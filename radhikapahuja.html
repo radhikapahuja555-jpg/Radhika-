@@ -1,0 +1,82 @@
+<html>
+    <head>
+        <title> else if statment</title>
+    </head>
+    <body>
+        <h3> grade example </h3>
+        <script>
+            let marks = 82;
+            if ( marks >= 90){
+                document.write("grade a");
+            } else if (marks >= 60){
+                document.write("grade b");
+            } else {
+                document.write("grade c");
+            }
+        </script>
+    </body>
+</html><!--  -->
+*<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <h2>Login Page</h2>
+    <input type="text"  id="user" placeholder="Username"><br><br>
+    <input type="password" id="pass" placeholder="Password"><br><br>
+    <button onclick="login()">Login</button>
+    <p id="msg"></p>
+    
+</body>
+</html><!--  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <h2>Login Page</h2>
+    <input type="text"  id="user" placeholder="Username"><br><br>
+    <input type="password" id="pass" placeholder="Password"><br><br>
+    <button onclick="login()">Login</button>
+    <p id="msg"></p>
+    <script>
+        function login(){
+            let u = document.getElementById("user").value;
+            let p = document.getElementById("pass").value;
+
+            if(u === "admin"  && p ==="123"){
+                document.getElementById("msg").innerHTML = "Login Successful";
+            }
+            else{
+                document.getElementById("msg").innerHTML = "Invalid Credentials";
+            }
+        }
+    </script>
+    
+</body>
+</html><!--  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+</head>
+<body>
+    <h2>Digital Clock</h2>
+    <h1 id="clock"></h1>
+    <script>
+        setInterval(showTime, 1000);
+        function showTime(){
+            let time  = newDate();
+            document.getElementById("clock").innerHTML = time.toLocaleTimeString();
+        }
+    </script>
+</body>
+</html>
